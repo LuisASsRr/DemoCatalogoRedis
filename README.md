@@ -6,6 +6,8 @@ La demo usa Redis en 127.0.0.1:6380 si está disponible. En Windows x64 inicia s
 
 ## Guion de exposición
 
+[Guía paso a paso: qué teclear, qué mostrar y qué decir](GUIA_EXPOSICION.md)
+
 1. Consulta (opción 1) el ID 42. Verás un MISS y dos registros de stock para el mismo teclado, Centro=10 y Norte=4.
 2. Repite la consulta. Verás un HIT y una sola lectura de la fuente para ese ID.
 3. Consulta el ID 43. Su primera lectura es un MISS. Ahora ambos productos están en Redis.
